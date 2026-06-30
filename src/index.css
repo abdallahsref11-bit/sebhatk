@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-serif: "Cinzel", "Playfair Display", serif;
+  --font-arabic: "Amiri", serif;
+  
+  --color-gold-50: #fbf7e6;
+  --color-gold-100: #f4eabe;
+  --color-gold-200: #e9d57f;
+  --color-gold-300: #dbba46;
+  --color-gold-400: #d4af37;
+  --color-gold-500: #b59025;
+  --color-gold-600: #93701b;
+  --color-gold-700: #715217;
+  --color-gold-800: #573f16;
+  --color-gold-900: #483415;
+  
+  --color-emerald-950: #022c22;
+  
+  --animate-spotlight: spotlight 2s ease .75s 1 normal forwards;
+}
+
+@keyframes spotlight {
+  0% {
+    opacity: 0;
+    transform: translate(-72%, -62%) scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -40%) scale(1);
+  }
+}
+
+/* Custom Typography Helpers */
+.font-cinzel {
+  font-family: var(--font-serif);
+}
+
+.font-amiri {
+  font-family: var(--font-arabic);
+}
+
+.font-jakarta {
+  font-family: var(--font-sans);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom premium ambient lighting and card patterns */
+.luxury-grid-bg {
+  background-image: radial-gradient(rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.islamic-pattern-bg {
+  background-color: #060608;
+  background-image: 
+    radial-gradient(circle at 50% 15%, rgba(212, 175, 55, 0.08), transparent 50%),
+    radial-gradient(circle at 10% 80%, rgba(212, 175, 55, 0.04), transparent 40%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23d4af37' fill-opacity='0.05' %3E%3Cpath d='M60 0 l15 15 h30 l-15 15 v30 l15 15 l-15 15 h-30 l-15-15 l-15 15 h-30 l15-15 v-30 l-15-15 l15-15 h30 z M60 20 l-10 10 h-20 v20 l-10 10 l10 10 v20 h20 l10 10 l10-10 h20 v-20 l10-10 l-10-10 v-20 h-20 z'/%3E%3Ccircle cx='60' cy='60' r='3.5'/%3E%3Ccircle cx='0' cy='0' r='3.5'/%3E%3Ccircle cx='120' cy='0' r='3.5'/%3E%3Ccircle cx='0' cy='120' r='3.5'/%3E%3Ccircle cx='120' cy='120' r='3.5'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+}
+
+.luxury-border {
+  border: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.luxury-border-hover:hover {
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  box-shadow: 0 0 20px rgba(212, 175, 55, 0.08);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #070707;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1917;
+  border: 2px solid #070707;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #292524;
+}
+
+/* Interactive Tasbih Ripple Effect */
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(212, 175, 55, 0.3);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}

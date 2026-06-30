@@ -1,0 +1,6 @@
+{
+  "name": "Subhatuk Luxury Tasbih",
+  "description": "An interactive, ultra-luxurious e-commerce and digital Dhikr companion for premium original Islamic prayer beads in Selangor, Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
