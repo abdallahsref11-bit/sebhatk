@@ -145,7 +145,7 @@ export default function Hero({ lang, onNavigate }: HeroProps) {
             {/* Image Showcase Container */}
             <div className="absolute inset-2 rounded-xl overflow-hidden bg-neutral-950/20 backdrop-blur-sm z-0">
               <img
-                src="/src/assets/images/hero_tasbih_showcase_1782839046060.jpg"
+                src="/images/hero_tasbih_showcase_1782839046060.jpg"
                 alt="Al-Asr Premium Tasbih"
                 className="w-full h-full object-cover transition-transform duration-[4000ms] ease-out group-hover:scale-110"
                 referrerPolicy="no-referrer"
